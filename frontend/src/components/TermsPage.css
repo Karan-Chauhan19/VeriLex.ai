@@ -1,0 +1,109 @@
+.terms-page {
+  min-height: 100vh;
+  background-color: #f7fafd;
+}
+
+.terms-page .verilex-app {
+  min-height: 100vh;
+  position: relative;
+}
+
+.terms-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 180px 20px 60px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  border-radius: 8px;
+}
+
+.terms-content h1 {
+  color: #1a2a6c;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.effective-date {
+  color: #666;
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 14px;
+}
+
+.terms-content section {
+  margin-bottom: 40px;
+}
+
+.terms-content h2 {
+  color: #1a2a6c;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.terms-content h3 {
+  color: #2a3a5a;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 20px 0 15px;
+}
+
+.terms-content p {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.terms-content ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.terms-content li {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.contact-info {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+.contact-info p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .terms-content {
+    padding: 100px 15px 40px;
+  }
+
+  .terms-content h1 {
+    font-size: 28px;
+  }
+
+  .terms-content h2 {
+    font-size: 22px;
+  }
+
+  .terms-content h3 {
+    font-size: 18px;
+  }
+
+  .terms-content p,
+  .terms-content li {
+    font-size: 15px;
+  }
+} 
